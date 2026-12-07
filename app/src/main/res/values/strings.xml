@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Камера</string>
+    <string name="take_photo">Сделать фото</string>
+    <string name="allow_camera">Разрешить доступ к камере</string>
+    <string name="camera_permission_needed">Для съёмки требуется разрешение на камеру</string>
+    <string name="starting_camera">Камера запускается…</string>
+    <string name="camera_ready">Камера готова</string>
+    <string name="taking_photo">Съёмка…</string>
+    <string name="photo_saved">Снимок сохранён в галерее</string>
+    <string name="camera_error">Не удалось запустить камеру</string>
+    <string name="capture_error">Не удалось сохранить снимок</string>
+    <string name="last_photo">Последний снимок</string>
+</resources>
